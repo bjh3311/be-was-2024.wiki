@@ -22,6 +22,9 @@ Concurrent 패키지안의 ExecutorService 인터페이스 구현체를 이용�
 
 Executors.newCachedThreadPool() 은 필요할 때 필요한 만큼의 쓰레드를 풀 생성함, 또한 이미 생성된 쓰레드가 있다면 이를 재활용 할 수 있다
 
+하지만 이 또한 완벽한 방법은 아니어서 제공하는 서비스의 특성에따라 커스터마이징 할 수 있다.
+<br><br>
+
 try-with-resource!! 사용후에 닫아줘야하는 자원들은 Closable 인터페이스를 구현하고 있으며, 사용 후에 close 메소드를 호출해주어야 했다.
 예를들어 FileInputStream이나 BufferedInputStream 같은 것들.
 하지만 자원 반납에 의해 코드가 복잡해지고 번거로워진다는 단점이 발생한다.
